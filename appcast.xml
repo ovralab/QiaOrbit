@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>QiaOrbit</title>
-    <link>https://raw.githubusercontent.com/ovralab/QiaOrbit/main/appcast.xml</link>
-    <description>QiaOrbit updates</description>
+    <link>https://github.com/ovralab/QiaOrbit/releases/latest/download/appcast.xml</link>
+    <description>QiaOrbit 更新</description>
     <language>zh-CN</language>
-        <item>
-      <title>QiaOrbit 1.0.2</title>
-      <pubDate>Sun, 29 Nov 2026 18:19:15 +0000</pubDate>
-      <sparkle:version>003</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+    <item>
+      <title>1.0.3</title>
+      <sparkle:version>004</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.2/QiaOrbit-1.0.2.dmg"
-        length="78956782" 
-        type="application/octet-stream" 
-        sparkle:edSignature="QznQ1EwCQDnN52+zdw0vt92Y3AUaON6wUQRETxvxjRU6sRT4pyrR1/0MEeA1TLKt1i1TszbQUDPNGnBVjBgXBg=="/>
+      <pubDate>Mon, 30 Nov 2026 04:48:52 +0000</pubDate>
+      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.3/QiaOrbit-1.0.3.dmg" sparkle:edSignature="Hk31mG1SfyJ3f91zd72b/pCAYtxDk8QjW8ycnCSn+x21X23DhwS9vKYZE4ojvT9WP7wBtZUEBYQq8og8VIdEBA==" length="71783525" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
