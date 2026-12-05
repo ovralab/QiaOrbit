@@ -6,12 +6,14 @@
     <description>QiaOrbit 更新</description>
     <language>zh-CN</language>
     <item>
-      <title>1.0.3</title>
-      <sparkle:version>004</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>QiaOrbit 1.0.4</title>
+      <pubDate>Sat, 05 Dec 2026 12:14:42 +0000</pubDate>
+      <sparkle:version>005</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 30 Nov 2026 05:33:45 +0000</pubDate>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.3/QiaOrbit-1.0.3.dmg" sparkle:edSignature="WAiZGum6qDYLsFFzEsSZpzQgM5rNckbgjf5gjjIGEjbRgv/DEDlM0p9bsLWPC/YyRHg3tOQ5kmp3sI03VwjXDg==" length="71783525" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.4/QiaOrbit-1.0.4.dmg" 
+        length="77735715" type="application/octet-stream" 
+        sparkle:edSignature="M5FRI0Hi1ECljv9BJZO9sZ2dSxdXRgwDJT6bOSvBqdbfW8w37uyRI9tcOsnaLB4Gcqkzu5iGgeTiLFp1wZfvCw=="/>
     </item>
   </channel>
 </rss>
