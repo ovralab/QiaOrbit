@@ -5,15 +5,7 @@
     <link>https://github.com/ovralab/QiaOrbit/releases/latest/download/</link>
     <description>QiaOrbit 的 Sparkle 更新源</description>
     <language>zh-CN</language>
-    
-    <item>
-      <title>QiaOrbit 1.0.5</title>
-      <pubDate>Sun, 06 Dec 2026 15:32:09 +0000</pubDate>
-      <sparkle:version>006</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.5/QiaOrbit-1.0.5.dmg" length="77735703" type="application/octet-stream" sparkle:edSignature="KfJ5qpvPyR0H+ViNkUXyq0QifDybKW1qfcf6RF0zAywlnPng+ylnsoGiCnhPEuwKSidGJJjHKCde4fLbYP2XCQ=="/>
-    </item>
+
   <item>
       <title>QiaOrbit 1.0.4</title>
       <pubDate>Sat, 05 Dec 2026 12:14:42 +0000</pubDate>
