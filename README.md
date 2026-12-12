@@ -4,9 +4,11 @@
 
 Import a configuration, route by website or app, and see where each connection actually went.
 
+<img src="https://img.shields.io/badge/macOS_14%2B-EAF2FF?style=flat" alt="macOS 14+"> <img src="https://img.shields.io/badge/Apple_Silicon-EAF2FF?style=flat" alt="Apple Silicon"> <img src="https://img.shields.io/badge/Native_macOS_UI-EAF2FF?style=flat" alt="Native macOS UI"> <img src="https://img.shields.io/badge/Apple_Notarized-EAF2FF?style=flat" alt="Apple Notarized">
+
 <a href="https://github.com/ovralab/QiaOrbit/releases/latest/download/QiaOrbit.dmg"><img src="assets/buttons/download-en.png" width="200" height="36" alt="Download for macOS"></a>&nbsp; <a href="https://minovra.app/products/qiaorbit"><img src="assets/buttons/website-en.png" width="180" height="36" alt="Official website"></a>
 
-macOS 14+ · Apple silicon&nbsp; <sup><a href="https://github.com/ovralab/QiaOrbit/releases/latest"><img src="https://img.shields.io/github/v/release/ovralab/QiaOrbit?label=Version&amp;labelColor=0066FF&amp;color=white&amp;style=plastic" height="20" align="middle" alt="Current release"></a></sup>&nbsp; · <a href="README.zh-CN.md">简体中文</a>
+<sup><a href="https://github.com/ovralab/QiaOrbit/releases/latest"><img src="https://img.shields.io/github/v/release/ovralab/QiaOrbit?label=Version&amp;labelColor=0066FF&amp;color=white&amp;style=plastic" height="20" align="middle" alt="Current release"></a></sup>&nbsp; · <a href="README.zh-CN.md">简体中文</a>
 
 <img src="assets/screenshots/dashboard-en.png" width="820" alt="QiaOrbit dashboard showing connection state, live throughput, network diagnostics and routing policy">
 
@@ -19,11 +21,11 @@ macOS 14+ · Apple silicon&nbsp; <sup><a href="https://github.com/ovralab/QiaOrb
 | **Node testing and switching** | Compare latency and stability, and check availability of common AI services. |
 | **Connection history** | See the actual egress path and the rule that matched; search, filter, and export to CSV. |
 
-## See where every connection went
+## Check a node before switching
 
-In **History**, search by app or destination to see whether traffic went direct, through the proxy, or was blocked — and which rule matched.
+Open a node’s details to see its connection quality, latency samples, actual exit IP, and AI service availability.
 
-<img src="assets/screenshots/history-en.png" width="820" alt="QiaOrbit connection history listing app, destination, method and matched rule">
+<img src="assets/screenshots/node-details-en.png" width="820" alt="QiaOrbit node details showing connection quality, latency samples, exit IP and AI service availability">
 
 ## Choose how traffic is routed
 
@@ -31,25 +33,19 @@ Set rules by domain, IP address, or app to send traffic directly, route it throu
 
 <img src="assets/screenshots/rules-en.png" width="820" alt="QiaOrbit traffic rules screen showing direct, proxy and block rules">
 
-## Check a node before switching
+## See where every connection went
 
-Open a node’s details to see its connection quality, latency samples, actual exit IP, and AI service availability.
+In **History**, search by app or destination to see whether traffic went direct, through the proxy, or was blocked — and which rule matched.
 
-<img src="assets/screenshots/node-details-en.png" width="820" alt="QiaOrbit node details showing connection quality, latency samples, exit IP and AI service availability">
-
-## App specifications
-
-| Item | Details |
-| --- | --- |
-| Interface | Native macOS interface built with SwiftUI |
-| Core | Mihomo (Clash.Meta) |
-| Signing | Developer ID signing and Apple notarization |
+<img src="assets/screenshots/history-en.png" width="820" alt="QiaOrbit connection history listing app, destination, method and matched rule">
 
 ## Get started
 
 1. Open the DMG and drag QiaOrbit into Applications.
-2. Import a ClashMeta / Mihomo subscription or local configuration, then select a node. QiaOrbit does not provide nodes or subscriptions.
+2. Import a Mihomo (Clash.Meta) subscription or local configuration, then select a node. QiaOrbit does not provide nodes or subscriptions.
 3. Enable System Proxy or TUN as needed. The first time you enable TUN, approve the network extension when macOS asks.
+
+## FAQ & support
 
 <details>
 <summary>System Proxy or TUN — which one?</summary>
@@ -65,6 +61,8 @@ Configuration, rules, and connection history are stored locally in `~/Library/Ap
 
 </details>
 
-[Official website](https://minovra.app/products/qiaorbit) · [Release notes](https://github.com/ovralab/QiaOrbit/releases) · [Rules repository](https://github.com/ovralab/Qiaorbit-rules) · [Support](https://minovra.app/support/new)
+Having trouble with a connection or the app? [Submit a support ticket](https://minovra.app/support/new) with your QiaOrbit version, macOS version, and steps to reproduce the issue.
+
+[Official website](https://minovra.app/products/qiaorbit) · [Release notes](https://github.com/ovralab/QiaOrbit/releases) · [Rules repository](https://github.com/ovralab/Qiaorbit-rules)
 
 <sub>© 2026 Minovra</sub>
