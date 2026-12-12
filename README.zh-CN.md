@@ -25,12 +25,17 @@ macOS 14+ · Apple 芯片&nbsp; <sup><a href="https://github.com/ovralab/QiaOrbi
 
 <img src="assets/screenshots/history-zh-CN.png" width="820" alt="QiaOrbit 连接记录，逐条显示应用、目标、连接方式与命中依据">
 
-<details>
-<summary>查看流量规则界面</summary>
+## 决定流量怎么走
+
+在「流量规则」中按域名、IP 或应用设置直连、代理或拦截。修改会自动应用于新连接。
 
 <img src="assets/screenshots/rules-zh-CN.png" width="820" alt="QiaOrbit 流量规则界面，展示直连、代理和拦截设置">
 
-</details>
+## 切换前先看节点质量
+
+打开「节点详情」，查看连接质量、延迟采样、实际出口 IP 和 AI 服务可用性。
+
+<img src="assets/screenshots/node-details-zh-CN.png" width="820" alt="QiaOrbit 节点详情，显示连接质量、延迟采样、实际出口 IP 和 AI 服务可用性">
 
 ## 应用规格
 

@@ -25,12 +25,17 @@ In **History**, search by app or destination to see whether traffic went direct,
 
 <img src="assets/screenshots/history-en.png" width="820" alt="QiaOrbit connection history listing app, destination, method and matched rule">
 
-<details>
-<summary>View the traffic rules screen</summary>
+## Choose how traffic is routed
+
+Set rules by domain, IP address, or app to send traffic directly, route it through a proxy, or block it. Changes apply to new connections.
 
 <img src="assets/screenshots/rules-en.png" width="820" alt="QiaOrbit traffic rules screen showing direct, proxy and block rules">
 
-</details>
+## Check a node before switching
+
+Open a node’s details to see its connection quality, latency samples, actual exit IP, and AI service availability.
+
+<img src="assets/screenshots/node-details-en.png" width="820" alt="QiaOrbit node details showing connection quality, latency samples, exit IP and AI service availability">
 
 ## App specifications
 
