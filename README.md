@@ -2,7 +2,7 @@
 
 Import a configuration, route by website or app, and see where each connection actually went.
 
-<img src="assets/badges/macos.svg" height="28" alt="macOS 14+">&nbsp; <img src="assets/badges/silicon.svg" height="28" alt="Apple Silicon">&nbsp; <img src="assets/badges/native-en.svg" height="28" alt="Native macOS UI">&nbsp; <img src="assets/badges/notarized-en.svg" height="28" alt="Apple Notarized">
+<img src="assets/badges/macos.svg" height="38" alt="macOS 14+">&nbsp; <img src="assets/badges/silicon.svg" height="28" alt="Apple Silicon">&nbsp; <img src="assets/badges/native-en.svg" height="28" alt="Native macOS UI">&nbsp; <img src="assets/badges/notarized-en.svg" height="28" alt="Apple Notarized">
 
 <a href="https://github.com/ovralab/QiaOrbit/releases/latest/download/QiaOrbit.dmg"><img src="assets/buttons/download-en.png" width="200" height="36" alt="Download for macOS"></a>&nbsp; <a href="https://minovra.app/products/qiaorbit"><img src="assets/buttons/website-en.png" width="180" height="36" alt="Official website"></a>
 
