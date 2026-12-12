@@ -1,6 +1,4 @@
-# <img src="assets/icon.png" height="50" align="middle" alt="">&nbsp; <img src="assets/wordmark.png" height="38" align="middle" alt="QiaOrbit">
-
-**连接更简单，流量有去向。**
+# <img src="assets/icon.png" height="50" align="middle" alt="">&nbsp; <img src="assets/wordmark-tagline-zh.svg" height="50" align="middle" alt="QiaOrbit — 连接更简单，流量有去向。">
 
 导入配置，按网站或应用设置分流，并查看每条连接的实际走向。
 
