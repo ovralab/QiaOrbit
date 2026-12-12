@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28">
+  <rect x=".5" y=".5" width="107" height="27" rx="7" fill="#F3F7FF" stroke="#D9E4F8"/>
+  <g transform="translate(8 6) scale(.8)" fill="none" stroke="#2463BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="11" rx="2"/><path d="M7 17h6m-3-3v3"/></g>
+  <text x="30" y="18" fill="#233D60" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="600">macOS 14+</text>
+</svg>

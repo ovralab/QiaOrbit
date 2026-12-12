@@ -1,10 +1,10 @@
 # <img src="assets/icon.png" height="50" align="middle" alt="">&nbsp; <img src="assets/wordmark.png" height="38" align="middle" alt="QiaOrbit">
 
-**原生 macOS 代理与分流客户端**
+**连接更简单，流量有去向。**
 
 导入配置，按网站或应用设置分流，并查看每条连接的实际走向。
 
-<img src="https://img.shields.io/badge/macOS_14%2B-EAF2FF?style=flat" alt="macOS 14+"> <img src="https://img.shields.io/badge/Apple_Silicon-EAF2FF?style=flat" alt="Apple Silicon"> <img src="https://img.shields.io/badge/macOS_%E5%8E%9F%E7%94%9F%E7%95%8C%E9%9D%A2-EAF2FF?style=flat" alt="macOS 原生界面"> <img src="https://img.shields.io/badge/Apple_%E5%85%AC%E8%AF%81-EAF2FF?style=flat" alt="Apple 公证">
+<img src="assets/badges/macos.svg" height="28" alt="macOS 14+">&nbsp; <img src="assets/badges/silicon.svg" height="28" alt="Apple Silicon">&nbsp; <img src="assets/badges/native-zh.svg" height="28" alt="macOS 原生界面">&nbsp; <img src="assets/badges/notarized-zh.svg" height="28" alt="Apple 公证">
 
 <a href="https://github.com/ovralab/QiaOrbit/releases/latest/download/QiaOrbit.dmg"><img src="assets/buttons/download-zh.png" width="182" height="36" alt="下载 macOS 版"></a>&nbsp; <a href="https://minovra.app/zh-CN/products/qiaorbit"><img src="assets/buttons/website-zh.png" width="146" height="36" alt="官方网站"></a>
 
