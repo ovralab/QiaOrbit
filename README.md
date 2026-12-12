@@ -1,4 +1,4 @@
-# <img src="assets/icon.png" height="60" align="middle" alt="">&nbsp; <img src="assets/wordmark-tagline-en.svg" height="40" align="middle" alt="QiaOrbit — Connect easily. Route traffic with clarity.">
+# <img src="assets/icon.png" height="60" align="middle" alt="">&nbsp; <img src="assets/wordmark-tagline-en.svg" height="45" align="middle" alt="QiaOrbit — Connect easily. Route traffic with clarity.">
 
 Import a configuration, route by website or app, and see where each connection actually went.
 
