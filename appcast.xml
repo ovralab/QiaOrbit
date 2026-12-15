@@ -14,7 +14,7 @@
       <sparkle:version>008</sparkle:version>
       <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.7/QiaOrbit-1.0.7.dmg" length="77867716" type="application/octet-stream" sparkle:edSignature="ral5AkHlEZO9se2EAh5IBFMN3Ap5mhAmEssow8NeaTRzqa/reeEDTJqZ/oVuUPHJLmYeTN/D2SdpUTQtHMiEAw=="/>
+      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.7/QiaOrbit-1.0.7.dmg" length="77867716" type="application/octet-stream" sparkle:edSignature="p1duyJn7SJFlJmMFa5VkMgMOyyR2WNJpSs8OpJKn8hXmzhkdKt3RqlfkhNfNev2+39IAkIPBOQ9dfz0HsBrwDw=="/>
     </item>
 <item>
       <title>QiaOrbit 1.0.6</title>
