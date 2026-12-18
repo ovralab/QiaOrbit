@@ -8,15 +8,16 @@
  
     
     
+    
     <item>
-      <title>1.0.8</title>
+      <title>QiaOrbit 1.0.8</title>
+      <pubDate>Fri, 18 Dec 2026 09:49:24 +0000</pubDate>
       <sparkle:version>009</sparkle:version>
       <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 15 Dec 2026 14:29:32 +0000</pubDate>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.8/QiaOrbit-1.0.8.dmg" sparkle:edSignature="uXRAR2oeLmGuh4+KX791WE0OuAR3P5mD8iADBfSND4K0/UXjw/m4hpyNvWr96xpaM2Ety9Y4kpA93DuLcuidAQ==" length="71909667" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.8/QiaOrbit-1.0.8.dmg" length="77525955" type="application/octet-stream" sparkle:edSignature="U9sNpnkVReulU56i4+v8JIHi/en8p5qVnawptpPQjd+aoDSe575MBqHqTCQ05geO7XBPLHIyktrE+LbbZSMkBw=="/>
     </item>
-    <item>
+<item>
       <title>QiaOrbit 1.0.7</title>
       <pubDate>Tue, 15 Dec 2026 13:25:53 +0000</pubDate>
       <sparkle:version>008</sparkle:version>
