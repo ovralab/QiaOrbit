@@ -10,6 +10,14 @@
     
     
     <item>
+      <title>QiaOrbit 1.0.9</title>
+      <sparkle:version>010</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 19 Dec 2026 06:52:55 +0000</pubDate>
+      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.9/QiaOrbit-1.0.9.dmg" sparkle:edSignature="0qSCuYoWtjpb/qeObj0XYqtg3iRbYB8xsnJhUNJ9C0q7QCucUev4O8GBaLVy/iyuTjL3HqwBeZdViCKAh7RXAg==" length="71615818" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>QiaOrbit 1.0.8</title>
       <pubDate>Fri, 18 Dec 2026 09:49:24 +0000</pubDate>
       <sparkle:version>009</sparkle:version>
