@@ -29,7 +29,7 @@
 
 在「流量规则」中按域名、IP 或应用设置直连、代理或拦截。修改会自动应用于新连接。
 
-QiaOrbit 可以检测其他 VPN，并在「其他 VPN 规则」中列出识别到的路由。命中这些规则的流量会绕过 QiaOrbit 代理，帮助减少办公软件通过企业 VPN 访问公司内网时的冲突。
+QiaOrbit 可以检测其他 VPN，并在「其他 VPN 规则」中列出识别到的路由。命中这些规则的流量会绕过 QiaOrbit 代理，继续由企业 VPN 处理。这样可以减少两者同时运行时对公司内网访问的影响。
 
 <img src="assets/screenshots/rules-zh-CN.png" width="820" alt="QiaOrbit 流量规则界面，展示自定义规则和「其他 VPN 规则」标签">
 
