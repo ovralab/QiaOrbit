@@ -29,7 +29,7 @@ Open a node’s details to see its connection quality, latency samples, actual e
 
 Set rules by domain, IP address, or app to send traffic directly, route it through a proxy, or block it. Changes apply to new connections.
 
-QiaOrbit can detect other VPNs and list their detected routes under **Other VPN Rules**. Traffic that matches those routes bypasses QiaOrbit’s proxy, helping reduce conflicts when company apps access internal services through a corporate VPN.
+Use QiaOrbit alongside your corporate VPN. QiaOrbit lists the VPN routes it detects under **Other VPN Rules**. Traffic to internal company services that matches those routes bypasses QiaOrbit’s proxy and continues through your corporate VPN.
 
 <img src="assets/screenshots/rules-en.png" width="820" alt="QiaOrbit traffic rules screen showing custom rules and the Other VPN Rules tab">
 
