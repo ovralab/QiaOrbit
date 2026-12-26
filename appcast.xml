@@ -6,14 +6,5 @@
     <description>QiaOrbit 的 Sparkle 更新源</description>
     <language>zh-CN</language>
  
-   
-    <item>
-      <title>QiaOrbit 1.0.101</title>
-      <pubDate>Sat, 26 Dec 2026 18:40:11 +0000</pubDate>
-      <sparkle:version>101</sparkle:version>
-      <sparkle:shortVersionString>1.0.101</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ovralab/QiaOrbit/releases/download/v1.0.101/QiaOrbit-1.0.101.dmg" length="61568960" type="application/octet-stream" sparkle:edSignature="/kwbUsRiEYKHxcaFiXWf9Mm2YqJxNEzwfaYYoXCNA4+exD0iwmjLHqLoNZSiMaqC5ZlqTe8/VjQdiqPHret/AA=="/>
-    </item>
   </channel>
 </rss>
